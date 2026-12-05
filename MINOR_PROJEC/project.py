@@ -1,17 +1,21 @@
+
 import openpyxl
 
-# Open the Excel file
 try:
-    workbook = openpyxl.load_workbook("../12603564.xlsx", data_only=True)
+    workbook = openpyxl.load_workbook(
+        r"C:\Users\kumar\OneDrive\Desktop\excel776\776\12603564.xlsx",
+        data_only=True
+    )
     sheet = workbook["Daily Log"]
+
+    print("Excel file opened successfully!")
 
 except FileNotFoundError:
     print("Excel file not found.")
-    exit()
 
 except Exception as error:
-    print("Error while opening Excel file:", error)
-    exit()
+    print("Error while opening Excel file:", error) 
+
 
 #=================================
 # Lists to store the daily data:-
